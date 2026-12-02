@@ -1,0 +1,85 @@
+{
+  "result_kind": "empirical",
+  "dataset_audit": {
+    "dataset": "Mendeley Data 2pw2m39yct v2",
+    "doi": "10.17632/2pw2m39yct.2",
+    "license": "CC BY 4.0",
+    "behavior_files": 59,
+    "verified_files": 60,
+    "participants_included": 59,
+    "trials_included": 11800,
+    "trials_per_session": {
+      "1": 5900,
+      "2": 5900
+    },
+    "missing_by_source_column": {
+      "iteration": 0,
+      "EEG sample": 0,
+      "decision": 0,
+      "win": 0,
+      "lose": 0,
+      "balance": 0
+    },
+    "exclusions": [],
+    "initial_balance": 2000,
+    "source_manifest_sha256": "da3b880b60bbecfb4489579dc5b4146cd4d6b82b08841d337a92365a3181d638",
+    "processed_sha256": "d7ace778d538692c485807775d065d56bc1dfbd103414d8bf17a3b20a87262c6"
+  },
+  "config": {
+    "primary_trials": 100,
+    "calibration_trials": 40,
+    "credit_scale": 100,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "split_seeds": [
+      173,
+      947,
+      2026
+    ],
+    "optimizer_starts": 5,
+    "optimizer_maxiter": 200,
+    "bootstrap_seed": 40623,
+    "bootstrap_draws": 10000,
+    "calibration_penalty": 1.0,
+    "simulation_seed": 203518,
+    "simulation_draws": 60,
+    "recovery_seeds": [
+      641,
+      1033,
+      4283
+    ],
+    "recovery_agents_per_seed": 16,
+    "recovery_trials": 200
+  },
+  "software": {
+    "python": "3.15.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "machine": "aarch64"
+  },
+  "artifacts": {
+    "behavior_blocks.csv": "62dc76f2aba0e6a7cd313ef463567d364757f499d64623dcd4ba126906266712",
+    "block_metrics.csv": "3eb0c0df86951a83cb5db2ac6c77cee4af9a607c89fa5b918e6dc21f33cb8f67",
+    "calibration.csv": "bee226b5f875a76c04e0b3e17599a089dd6f95dc4d4c7d737ac66f183b0f9e5e",
+    "expected_choices.csv": "461c26e9b7c3c3dd15d474fdaaeb0f2616e11586033c2fe98d404c92c0c7974a",
+    "forward_checks.csv": "0c5bf78018cb2164a936db1c3e87bd779dc1a520a4704193f18bdcf586df39b5",
+    "inner_selection.csv": "3d1e456ec1c571a5e5661abbfe98140efbfc3ac5a0c3fe455ec2d63f76b823af",
+    "learning_curves.csv": "fea0de59cbbe5270d2ba4e8c75ca70d454a6b4b12ac9c192b46e74ffb331ea72",
+    "model_summary.csv": "7ca6b63afbed3e9a31a29246e58c2d2f7485219d1ff51f2028a4b8bff41b78f0",
+    "observed_choices.csv": "de6d76339e494317ba8213ecf28a9506e3b1cccec6be8e6bdaee3a599090f3f3",
+    "optimizer_starts.csv": "48198289529f65341fbac038bf9e53a5757964fe194e36a7e03db84bd6f7e7b8",
+    "paired_comparisons.csv": "42e19e91808b76632c2bb0d3d626826d4934ca22d41bda636078021afa90aece",
+    "parameters.csv": "b515971b9b937c2b6c0dee41added2b4edf4a7afee861942662bcf54aca8e667",
+    "participant_metrics.csv": "59ae145fba13432d2268a4abd09efa3413199555b3bd94d56670f2d7b1e9840d",
+    "predictions.csv.gz": "66d644727247ba6f123003322ec79d685967a298002a514aa56e1c3037506056",
+    "seed_metrics.csv": "92b3093c141d92bd67ee50772adad981caf61d95fd5f6ef687024ae0ebe5ebe6",
+    "splits.csv": "2ca05d092361924efa7aebcae580a0096f96ce4a8aea0ab33137d1984e15fbcd",
+    "synthetic_recovery_agents.csv": "6efd97d2a90c43d256b570976a6f8245b993afca0477e04c56fa224cfc056bbc",
+    "synthetic_recovery_summary.csv": "2ddaeb719eb989755cc7cff9cc77f3fc31405e01e17cf6a97e42088275617cb5"
+  },
+  "publication_artifacts": {
+    "behavior_summary.csv": "3e28a833d190f759f38a63aed4f644f295ef30b003685270fd04c2bf1477cf29",
+    "population_parameters.csv": "a80fee083afd6676cdb4e8e27befa92f83dd46906bafc03ba5cdd6eb8ce3c1f5"
+  }
+}

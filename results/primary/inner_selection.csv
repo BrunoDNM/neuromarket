@@ -1,0 +1,106 @@
+seed,fold,model,inner_nll,selected
+173,1,Frequency,1.35653544,False
+173,1,Previous choice,1.353205193,False
+173,1,Q-learning,1.339405467,False
+173,1,Sticky Q,1.334566724,False
+173,1,EVL,1.348063282,False
+173,1,PVL-Delta,1.275702537,False
+173,1,PVL-Decay,1.265701066,True
+173,2,Frequency,1.355734373,False
+173,2,Previous choice,1.331071536,False
+173,2,Q-learning,1.347889555,False
+173,2,Sticky Q,1.327009276,False
+173,2,EVL,1.335905846,False
+173,2,PVL-Delta,1.283655088,False
+173,2,PVL-Decay,1.25563944,True
+173,3,Frequency,1.354419962,False
+173,3,Previous choice,1.334408193,False
+173,3,Q-learning,1.364206495,False
+173,3,Sticky Q,1.328291817,False
+173,3,EVL,1.345491741,False
+173,3,PVL-Delta,1.274475111,False
+173,3,PVL-Decay,1.264246828,True
+173,4,Frequency,1.362468053,False
+173,4,Previous choice,1.334225087,False
+173,4,Q-learning,1.352572653,False
+173,4,Sticky Q,1.327736978,False
+173,4,EVL,1.346614565,False
+173,4,PVL-Delta,1.303266968,False
+173,4,PVL-Decay,1.273323082,True
+173,5,Frequency,1.356434142,False
+173,5,Previous choice,1.333181733,False
+173,5,Q-learning,1.348019041,False
+173,5,Sticky Q,1.331464112,False
+173,5,EVL,1.334372097,False
+173,5,PVL-Delta,1.29346539,False
+173,5,PVL-Decay,1.274260455,True
+947,1,Frequency,1.358377702,False
+947,1,Previous choice,1.350292649,False
+947,1,Q-learning,1.34924156,False
+947,1,Sticky Q,1.341647018,False
+947,1,EVL,1.345857905,False
+947,1,PVL-Delta,1.293578759,False
+947,1,PVL-Decay,1.282097796,True
+947,2,Frequency,1.356801872,False
+947,2,Previous choice,1.341269105,False
+947,2,Q-learning,1.346329784,False
+947,2,Sticky Q,1.336789525,False
+947,2,EVL,1.348461627,False
+947,2,PVL-Delta,1.282449549,False
+947,2,PVL-Decay,1.271763612,True
+947,3,Frequency,1.355633964,False
+947,3,Previous choice,1.32286983,False
+947,3,Q-learning,1.341740288,False
+947,3,Sticky Q,1.310133031,False
+947,3,EVL,1.338008263,False
+947,3,PVL-Delta,1.276912432,False
+947,3,PVL-Decay,1.248825458,True
+947,4,Frequency,1.35649723,False
+947,4,Previous choice,1.351129618,False
+947,4,Q-learning,1.351005209,False
+947,4,Sticky Q,1.345370104,False
+947,4,EVL,1.344969549,False
+947,4,PVL-Delta,1.29368376,False
+947,4,PVL-Decay,1.276707128,True
+947,5,Frequency,1.357325745,False
+947,5,Previous choice,1.324364978,False
+947,5,Q-learning,1.3467809,False
+947,5,Sticky Q,1.320064431,False
+947,5,EVL,1.336181104,False
+947,5,PVL-Delta,1.283855211,False
+947,5,PVL-Decay,1.25906719,True
+2026,1,Frequency,1.357000414,False
+2026,1,Previous choice,1.350099375,False
+2026,1,Q-learning,1.377283951,False
+2026,1,Sticky Q,1.342474801,False
+2026,1,EVL,1.343942779,False
+2026,1,PVL-Delta,1.30376607,False
+2026,1,PVL-Decay,1.279209316,True
+2026,2,Frequency,1.36340836,False
+2026,2,Previous choice,1.343848308,False
+2026,2,Q-learning,1.33932934,False
+2026,2,Sticky Q,1.330035919,False
+2026,2,EVL,1.349663821,False
+2026,2,PVL-Delta,1.278406537,False
+2026,2,PVL-Decay,1.267378485,True
+2026,3,Frequency,1.358478873,False
+2026,3,Previous choice,1.339507045,False
+2026,3,Q-learning,1.346545589,False
+2026,3,Sticky Q,1.332978947,False
+2026,3,EVL,1.337938574,False
+2026,3,PVL-Delta,1.28701005,False
+2026,3,PVL-Decay,1.27091811,True
+2026,4,Frequency,1.350600448,False
+2026,4,Previous choice,1.3209827,False
+2026,4,Q-learning,1.341037141,False
+2026,4,Sticky Q,1.313386779,False
+2026,4,EVL,1.338467636,False
+2026,4,PVL-Delta,1.269419378,False
+2026,4,PVL-Decay,1.24502,True
+2026,5,Frequency,1.359471854,False
+2026,5,Previous choice,1.337438206,False
+2026,5,Q-learning,1.348290721,False
+2026,5,Sticky Q,1.332044946,False
+2026,5,EVL,1.358305312,False
+2026,5,PVL-Delta,1.29311857,False
+2026,5,PVL-Decay,1.274816484,True

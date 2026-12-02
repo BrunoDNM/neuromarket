@@ -1,0 +1,18 @@
+{
+  "primary_trials": 100,
+  "calibration_trials": 40,
+  "credit_scale": 100,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "split_seeds": [173, 947, 2026],
+  "optimizer_starts": 5,
+  "optimizer_maxiter": 200,
+  "bootstrap_seed": 40623,
+  "bootstrap_draws": 10000,
+  "calibration_penalty": 1.0,
+  "simulation_seed": 203518,
+  "simulation_draws": 60,
+  "recovery_seeds": [641, 1033, 4283],
+  "recovery_agents_per_seed": 16,
+  "recovery_trials": 200
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuromarket"
+version = "0.1.0"
+description = "Participant-held-out behavioral modeling of the Iowa Gambling Task"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.1,<4", "scipy>=1.11,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+dashboard = ["streamlit>=1.47,<2", "altair>=5,<7"]
+
+[project.scripts]
+neuromarket = "neuromarket.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+"neuromarket.models" = ["kernel.c", "libchoice.so", "libchoice.dylib"]

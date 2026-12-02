@@ -1,0 +1,706 @@
+seed,fold,stage,model,parameter,estimate,lower,upper,boundary,successful
+173,1,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+173,1,outer,Q-learning,inverse_temperature,0.1740812808,0,20,False,True
+173,1,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+173,1,outer,Sticky Q,inverse_temperature,0.1574398988,0,20,False,True
+173,1,outer,Sticky Q,perseveration,0.3056289902,-3,6,False,True
+173,1,outer,EVL,learning_rate,0.8304440456,0.005,0.995,False,True
+173,1,outer,EVL,consistency,-0.119741854,-5,5,False,True
+173,1,outer,EVL,gain_attention,0.7215397447,0,1,False,True
+173,1,outer,PVL-Delta,learning_rate,0.9407078352,0.005,0.995,False,True
+173,1,outer,PVL-Delta,inverse_temperature,0.8935064263,0,20,False,True
+173,1,outer,PVL-Delta,loss_weight,0.5381264101,0,5,False,True
+173,1,outer,PVL-Delta,curvature,0.1517896305,0.05,1,False,True
+173,1,outer,PVL-Decay,retention,0.7114820783,0,0.995,False,True
+173,1,outer,PVL-Decay,inverse_temperature,0.6276749336,0,20,False,True
+173,1,outer,PVL-Decay,loss_weight,1.684141651,0,5,False,True
+173,1,outer,PVL-Decay,curvature,0.2110094752,0.05,1,False,True
+173,1,outer,AMVL,learning_rate,0.07749604616,0.005,0.995,False,True
+173,1,outer,AMVL,inverse_temperature,8.850046913,0,20,False,True
+173,1,outer,AMVL,loss_weight,0.4222605823,0,5,False,True
+173,1,outer,AMVL,base_decay,0.6673243807,0,0.75,False,True
+173,1,outer,AMVL,adaptive_decay,0,0,1,True,True
+173,1,outer,AMVL,adaptive_rate,0.05022699086,0,1,False,True
+173,1,outer,AMVL,perseveration,-0.3776115074,-3,6,False,True
+173,1,outer,AMVL constant decay,learning_rate,0.07749552487,0.005,0.995,False,True
+173,1,outer,AMVL constant decay,inverse_temperature,8.849984448,0,20,False,True
+173,1,outer,AMVL constant decay,loss_weight,0.4222517809,0,5,False,True
+173,1,outer,AMVL constant decay,base_decay,0.6673332737,0,0.75,False,True
+173,1,outer,AMVL constant decay,adaptive_rate,0.05023383198,0,1,False,True
+173,1,outer,AMVL constant decay,perseveration,-0.3776215082,-3,6,False,True
+173,1,outer,AMVL symmetric,learning_rate,0.008398865351,0.005,0.995,False,True
+173,1,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+173,1,outer,AMVL symmetric,base_decay,0.3695410591,0,0.75,False,True
+173,1,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+173,1,outer,AMVL symmetric,adaptive_rate,0.04962120235,0,1,False,True
+173,1,outer,AMVL symmetric,perseveration,-0.09255858629,-3,6,False,True
+173,1,outer,AMVL constant rate,learning_rate,0.1015472316,0.005,0.995,False,True
+173,1,outer,AMVL constant rate,inverse_temperature,8.427337984,0,20,False,True
+173,1,outer,AMVL constant rate,loss_weight,0.4028263605,0,5,False,True
+173,1,outer,AMVL constant rate,base_decay,0.6740541014,0,0.75,False,True
+173,1,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+173,1,outer,AMVL constant rate,perseveration,-0.398730675,-3,6,False,True
+173,1,outer,AMVL no stickiness,learning_rate,0.01344383682,0.005,0.995,False,True
+173,1,outer,AMVL no stickiness,inverse_temperature,13.82983357,0,20,False,True
+173,1,outer,AMVL no stickiness,loss_weight,0.5774565127,0,5,False,True
+173,1,outer,AMVL no stickiness,base_decay,0.1940818042,0,0.75,False,True
+173,1,outer,AMVL no stickiness,adaptive_decay,1,0,1,True,True
+173,1,outer,AMVL no stickiness,adaptive_rate,0.0725495933,0,1,False,True
+173,2,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+173,2,outer,Q-learning,inverse_temperature,0.158197291,0,20,False,True
+173,2,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+173,2,outer,Sticky Q,inverse_temperature,0.1321192193,0,20,False,True
+173,2,outer,Sticky Q,perseveration,0.5171770354,-3,6,False,True
+173,2,outer,EVL,learning_rate,0.04753739992,0.005,0.995,False,True
+173,2,outer,EVL,consistency,0.9182988639,-5,5,False,True
+173,2,outer,EVL,gain_attention,0.6866497839,0,1,False,True
+173,2,outer,PVL-Delta,learning_rate,0.9480868132,0.005,0.995,False,True
+173,2,outer,PVL-Delta,inverse_temperature,0.9681552114,0,20,False,True
+173,2,outer,PVL-Delta,loss_weight,0.3410996118,0,5,False,True
+173,2,outer,PVL-Delta,curvature,0.2800981077,0.05,1,False,True
+173,2,outer,PVL-Decay,retention,0.6797058709,0,0.995,False,True
+173,2,outer,PVL-Decay,inverse_temperature,0.7426629147,0,20,False,True
+173,2,outer,PVL-Decay,loss_weight,1.018572441,0,5,False,True
+173,2,outer,PVL-Decay,curvature,0.2408071771,0.05,1,False,True
+173,2,outer,AMVL,learning_rate,0.1596420263,0.005,0.995,False,True
+173,2,outer,AMVL,inverse_temperature,5.591425948,0,20,False,True
+173,2,outer,AMVL,loss_weight,0.2178853875,0,5,False,True
+173,2,outer,AMVL,base_decay,0.7025203218,0,0.75,False,True
+173,2,outer,AMVL,adaptive_decay,0,0,1,True,True
+173,2,outer,AMVL,adaptive_rate,0,0,1,True,True
+173,2,outer,AMVL,perseveration,-0.2594856579,-3,6,False,True
+173,2,outer,AMVL constant decay,learning_rate,0.1596408047,0.005,0.995,False,True
+173,2,outer,AMVL constant decay,inverse_temperature,5.591464558,0,20,False,True
+173,2,outer,AMVL constant decay,loss_weight,0.2178862088,0,5,False,True
+173,2,outer,AMVL constant decay,base_decay,0.702523483,0,0.75,False,True
+173,2,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+173,2,outer,AMVL constant decay,perseveration,-0.2594858571,-3,6,False,True
+173,2,outer,AMVL symmetric,learning_rate,0.01110838701,0.005,0.995,False,True
+173,2,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+173,2,outer,AMVL symmetric,base_decay,0.219577281,0,0.75,False,True
+173,2,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+173,2,outer,AMVL symmetric,adaptive_rate,0.01298287068,0,1,False,True
+173,2,outer,AMVL symmetric,perseveration,0.3226638796,-3,6,False,True
+173,2,outer,AMVL constant rate,learning_rate,0.1596410111,0.005,0.995,False,True
+173,2,outer,AMVL constant rate,inverse_temperature,5.591448531,0,20,False,True
+173,2,outer,AMVL constant rate,loss_weight,0.2178863169,0,5,False,True
+173,2,outer,AMVL constant rate,base_decay,0.702519532,0,0.75,False,True
+173,2,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+173,2,outer,AMVL constant rate,perseveration,-0.2594858291,-3,6,False,True
+173,2,outer,AMVL no stickiness,learning_rate,0.107194765,0.005,0.995,False,True
+173,2,outer,AMVL no stickiness,inverse_temperature,6.365171275,0,20,False,True
+173,2,outer,AMVL no stickiness,loss_weight,0.2880681116,0,5,False,True
+173,2,outer,AMVL no stickiness,base_decay,0.6214983987,0,0.75,False,True
+173,2,outer,AMVL no stickiness,adaptive_decay,0,0,1,True,True
+173,2,outer,AMVL no stickiness,adaptive_rate,0,0,1,True,True
+173,3,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+173,3,outer,Q-learning,inverse_temperature,0.1683281891,0,20,False,True
+173,3,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+173,3,outer,Sticky Q,inverse_temperature,0.146222847,0,20,False,True
+173,3,outer,Sticky Q,perseveration,0.4139720227,-3,6,False,True
+173,3,outer,EVL,learning_rate,0.05313033806,0.005,0.995,False,True
+173,3,outer,EVL,consistency,0.8969886546,-5,5,False,True
+173,3,outer,EVL,gain_attention,0.6832113432,0,1,False,True
+173,3,outer,PVL-Delta,learning_rate,0.9616013108,0.005,0.995,False,True
+173,3,outer,PVL-Delta,inverse_temperature,1.010047513,0,20,False,True
+173,3,outer,PVL-Delta,loss_weight,0.3344802212,0,5,False,True
+173,3,outer,PVL-Delta,curvature,0.2750840519,0.05,1,False,True
+173,3,outer,PVL-Decay,retention,0.6704547078,0,0.995,False,True
+173,3,outer,PVL-Decay,inverse_temperature,0.6875634428,0,20,False,True
+173,3,outer,PVL-Decay,loss_weight,1.546536439,0,5,False,True
+173,3,outer,PVL-Decay,curvature,0.1901728139,0.05,1,False,True
+173,3,outer,AMVL,learning_rate,0.2503265665,0.005,0.995,False,True
+173,3,outer,AMVL,inverse_temperature,3.891299283,0,20,False,True
+173,3,outer,AMVL,loss_weight,0.2184321763,0,5,False,True
+173,3,outer,AMVL,base_decay,0.6285575356,0,0.75,False,True
+173,3,outer,AMVL,adaptive_decay,0,0,1,True,True
+173,3,outer,AMVL,adaptive_rate,0,0,1,True,True
+173,3,outer,AMVL,perseveration,-0.3131711434,-3,6,False,True
+173,3,outer,AMVL constant decay,learning_rate,0.2503280814,0.005,0.995,False,True
+173,3,outer,AMVL constant decay,inverse_temperature,3.891299578,0,20,False,True
+173,3,outer,AMVL constant decay,loss_weight,0.2184304737,0,5,False,True
+173,3,outer,AMVL constant decay,base_decay,0.6285653943,0,0.75,False,True
+173,3,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+173,3,outer,AMVL constant decay,perseveration,-0.3131760879,-3,6,False,True
+173,3,outer,AMVL symmetric,learning_rate,0.005,0.005,0.995,True,True
+173,3,outer,AMVL symmetric,inverse_temperature,1.546388372,0,20,False,True
+173,3,outer,AMVL symmetric,base_decay,0.0193906382,0,0.75,False,True
+173,3,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+173,3,outer,AMVL symmetric,adaptive_rate,0.8093940147,0,1,False,True
+173,3,outer,AMVL symmetric,perseveration,0.2382298644,-3,6,False,True
+173,3,outer,AMVL constant rate,learning_rate,0.2503265441,0.005,0.995,False,True
+173,3,outer,AMVL constant rate,inverse_temperature,3.891327755,0,20,False,True
+173,3,outer,AMVL constant rate,loss_weight,0.2184294718,0,5,False,True
+173,3,outer,AMVL constant rate,base_decay,0.6285675645,0,0.75,False,True
+173,3,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+173,3,outer,AMVL constant rate,perseveration,-0.3131788736,-3,6,False,True
+173,3,outer,AMVL no stickiness,learning_rate,0.995,0.005,0.995,True,True
+173,3,outer,AMVL no stickiness,inverse_temperature,1.320099904,0,20,False,True
+173,3,outer,AMVL no stickiness,loss_weight,0.05811011816,0,5,False,True
+173,3,outer,AMVL no stickiness,base_decay,0.09425428155,0,0.75,False,True
+173,3,outer,AMVL no stickiness,adaptive_decay,0,0,1,True,True
+173,3,outer,AMVL no stickiness,adaptive_rate,0.0008600481502,0,1,False,True
+173,4,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+173,4,outer,Q-learning,inverse_temperature,0.1480519218,0,20,False,True
+173,4,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+173,4,outer,Sticky Q,inverse_temperature,0.1255374136,0,20,False,True
+173,4,outer,Sticky Q,perseveration,0.4975962449,-3,6,False,True
+173,4,outer,EVL,learning_rate,0.04634066373,0.005,0.995,False,True
+173,4,outer,EVL,consistency,0.9591355603,-5,5,False,True
+173,4,outer,EVL,gain_attention,0.6762573928,0,1,False,True
+173,4,outer,PVL-Delta,learning_rate,0.9068520744,0.005,0.995,False,True
+173,4,outer,PVL-Delta,inverse_temperature,0.8186917615,0,20,False,True
+173,4,outer,PVL-Delta,loss_weight,0.5481654719,0,5,False,True
+173,4,outer,PVL-Delta,curvature,0.15196721,0.05,1,False,True
+173,4,outer,PVL-Decay,retention,0.7003974544,0,0.995,False,True
+173,4,outer,PVL-Decay,inverse_temperature,0.664386772,0,20,False,True
+173,4,outer,PVL-Decay,loss_weight,1.235757606,0,5,False,True
+173,4,outer,PVL-Decay,curvature,0.2082116299,0.05,1,False,True
+173,4,outer,AMVL,learning_rate,0.04317949353,0.005,0.995,False,True
+173,4,outer,AMVL,inverse_temperature,11.78610729,0,20,False,True
+173,4,outer,AMVL,loss_weight,0.3400355683,0,5,False,True
+173,4,outer,AMVL,base_decay,0.3709369044,0,0.75,False,True
+173,4,outer,AMVL,adaptive_decay,1,0,1,True,True
+173,4,outer,AMVL,adaptive_rate,0.02751261025,0,1,False,True
+173,4,outer,AMVL,perseveration,-0.05723334668,-3,6,False,True
+173,4,outer,AMVL constant decay,learning_rate,0.07540733881,0.005,0.995,False,True
+173,4,outer,AMVL constant decay,inverse_temperature,8.650924537,0,20,False,True
+173,4,outer,AMVL constant decay,loss_weight,0.3015332735,0,5,False,True
+173,4,outer,AMVL constant decay,base_decay,0.6814229732,0,0.75,False,True
+173,4,outer,AMVL constant decay,adaptive_rate,0.01462806275,0,1,False,True
+173,4,outer,AMVL constant decay,perseveration,-0.1118040989,-3,6,False,True
+173,4,outer,AMVL symmetric,learning_rate,0.01221130855,0.005,0.995,False,True
+173,4,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+173,4,outer,AMVL symmetric,base_decay,0.02169091475,0,0.75,False,True
+173,4,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+173,4,outer,AMVL symmetric,adaptive_rate,0.007069692027,0,1,False,True
+173,4,outer,AMVL symmetric,perseveration,0.3256848719,-3,6,False,True
+173,4,outer,AMVL constant rate,learning_rate,0.0562359908,0.005,0.995,False,True
+173,4,outer,AMVL constant rate,inverse_temperature,11.32413312,0,20,False,True
+173,4,outer,AMVL constant rate,loss_weight,0.3273118294,0,5,False,True
+173,4,outer,AMVL constant rate,base_decay,0.4069835768,0,0.75,False,True
+173,4,outer,AMVL constant rate,adaptive_decay,1,0,1,True,True
+173,4,outer,AMVL constant rate,perseveration,-0.07564512602,-3,6,False,True
+173,4,outer,AMVL no stickiness,learning_rate,0.03323092703,0.005,0.995,False,True
+173,4,outer,AMVL no stickiness,inverse_temperature,13.37037712,0,20,False,True
+173,4,outer,AMVL no stickiness,loss_weight,0.3629154157,0,5,False,True
+173,4,outer,AMVL no stickiness,base_decay,0.2957956992,0,0.75,False,True
+173,4,outer,AMVL no stickiness,adaptive_decay,1,0,1,True,True
+173,4,outer,AMVL no stickiness,adaptive_rate,0.02794009295,0,1,False,True
+173,5,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+173,5,outer,Q-learning,inverse_temperature,0.1548026897,0,20,False,True
+173,5,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+173,5,outer,Sticky Q,inverse_temperature,0.1342534457,0,20,False,True
+173,5,outer,Sticky Q,perseveration,0.4305358395,-3,6,False,True
+173,5,outer,EVL,learning_rate,0.04543097074,0.005,0.995,False,True
+173,5,outer,EVL,consistency,0.972649665,-5,5,False,True
+173,5,outer,EVL,gain_attention,0.6793203536,0,1,False,True
+173,5,outer,PVL-Delta,learning_rate,0.9522500531,0.005,0.995,False,True
+173,5,outer,PVL-Delta,inverse_temperature,0.8168115235,0,20,False,True
+173,5,outer,PVL-Delta,loss_weight,0.5299489071,0,5,False,True
+173,5,outer,PVL-Delta,curvature,0.2173798276,0.05,1,False,True
+173,5,outer,PVL-Decay,retention,0.7460344554,0,0.995,False,True
+173,5,outer,PVL-Decay,inverse_temperature,0.6100985901,0,20,False,True
+173,5,outer,PVL-Decay,loss_weight,1.222398857,0,5,False,True
+173,5,outer,PVL-Decay,curvature,0.217653665,0.05,1,False,True
+173,5,outer,AMVL,learning_rate,0.05001229347,0.005,0.995,False,True
+173,5,outer,AMVL,inverse_temperature,11.83000972,0,20,False,True
+173,5,outer,AMVL,loss_weight,0.3300600263,0,5,False,True
+173,5,outer,AMVL,base_decay,0.1686771347,0,0.75,False,True
+173,5,outer,AMVL,adaptive_decay,1,0,1,True,True
+173,5,outer,AMVL,adaptive_rate,0,0,1,True,True
+173,5,outer,AMVL,perseveration,-0.0997569121,-3,6,False,True
+173,5,outer,AMVL constant decay,learning_rate,0.08806190761,0.005,0.995,False,True
+173,5,outer,AMVL constant decay,inverse_temperature,7.909317145,0,20,False,True
+173,5,outer,AMVL constant decay,loss_weight,0.2850653208,0,5,False,True
+173,5,outer,AMVL constant decay,base_decay,0.5782618348,0,0.75,False,True
+173,5,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+173,5,outer,AMVL constant decay,perseveration,-0.1716701467,-3,6,False,True
+173,5,outer,AMVL symmetric,learning_rate,0.01255168283,0.005,0.995,False,True
+173,5,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+173,5,outer,AMVL symmetric,base_decay,0,0,0.75,True,True
+173,5,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+173,5,outer,AMVL symmetric,adaptive_rate,0.005981709006,0,1,False,True
+173,5,outer,AMVL symmetric,perseveration,0.2715528373,-3,6,False,True
+173,5,outer,AMVL constant rate,learning_rate,0.05001067188,0.005,0.995,False,True
+173,5,outer,AMVL constant rate,inverse_temperature,11.83020316,0,20,False,True
+173,5,outer,AMVL constant rate,loss_weight,0.330062584,0,5,False,True
+173,5,outer,AMVL constant rate,base_decay,0.1686637445,0,0.75,False,True
+173,5,outer,AMVL constant rate,adaptive_decay,1,0,1,True,True
+173,5,outer,AMVL constant rate,perseveration,-0.09974564537,-3,6,False,True
+173,5,outer,AMVL no stickiness,learning_rate,0.03670276359,0.005,0.995,False,True
+173,5,outer,AMVL no stickiness,inverse_temperature,12.85247135,0,20,False,True
+173,5,outer,AMVL no stickiness,loss_weight,0.3597918293,0,5,False,True
+173,5,outer,AMVL no stickiness,base_decay,0.02268764723,0,0.75,False,True
+173,5,outer,AMVL no stickiness,adaptive_decay,1,0,1,True,True
+173,5,outer,AMVL no stickiness,adaptive_rate,0.009701040875,0,1,False,True
+947,1,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+947,1,outer,Q-learning,inverse_temperature,0.1561596394,0,20,False,True
+947,1,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+947,1,outer,Sticky Q,inverse_temperature,0.1378521762,0,20,False,True
+947,1,outer,Sticky Q,perseveration,0.3774294386,-3,6,False,True
+947,1,outer,EVL,learning_rate,0.04558621352,0.005,0.995,False,True
+947,1,outer,EVL,consistency,0.9627177498,-5,5,False,True
+947,1,outer,EVL,gain_attention,0.6805220331,0,1,False,True
+947,1,outer,PVL-Delta,learning_rate,0.9493553947,0.005,0.995,False,True
+947,1,outer,PVL-Delta,inverse_temperature,0.8351589834,0,20,False,True
+947,1,outer,PVL-Delta,loss_weight,0.5004009637,0,5,False,True
+947,1,outer,PVL-Delta,curvature,0.2017552982,0.05,1,False,True
+947,1,outer,PVL-Decay,retention,0.7231543199,0,0.995,False,True
+947,1,outer,PVL-Decay,inverse_temperature,0.6105033735,0,20,False,True
+947,1,outer,PVL-Decay,loss_weight,1.407228231,0,5,False,True
+947,1,outer,PVL-Decay,curvature,0.2095792559,0.05,1,False,True
+947,1,outer,AMVL,learning_rate,0.1070954753,0.005,0.995,False,True
+947,1,outer,AMVL,inverse_temperature,7.470115192,0,20,False,True
+947,1,outer,AMVL,loss_weight,0.2727420751,0,5,False,True
+947,1,outer,AMVL,base_decay,0.7048434208,0,0.75,False,True
+947,1,outer,AMVL,adaptive_decay,0,0,1,True,True
+947,1,outer,AMVL,adaptive_rate,0,0,1,True,True
+947,1,outer,AMVL,perseveration,-0.2966478189,-3,6,False,True
+947,1,outer,AMVL constant decay,learning_rate,0.1070965169,0.005,0.995,False,True
+947,1,outer,AMVL constant decay,inverse_temperature,7.470049136,0,20,False,True
+947,1,outer,AMVL constant decay,loss_weight,0.2727426118,0,5,False,True
+947,1,outer,AMVL constant decay,base_decay,0.7048401822,0,0.75,False,True
+947,1,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+947,1,outer,AMVL constant decay,perseveration,-0.2966469594,-3,6,False,True
+947,1,outer,AMVL symmetric,learning_rate,0.007951297722,0.005,0.995,False,True
+947,1,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+947,1,outer,AMVL symmetric,base_decay,0.0345352208,0,0.75,False,True
+947,1,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+947,1,outer,AMVL symmetric,adaptive_rate,0.02286322611,0,1,False,True
+947,1,outer,AMVL symmetric,perseveration,0.1807708638,-3,6,False,True
+947,1,outer,AMVL constant rate,learning_rate,0.1070955429,0.005,0.995,False,True
+947,1,outer,AMVL constant rate,inverse_temperature,7.470112345,0,20,False,True
+947,1,outer,AMVL constant rate,loss_weight,0.272742425,0,5,False,True
+947,1,outer,AMVL constant rate,base_decay,0.7048419207,0,0.75,False,True
+947,1,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+947,1,outer,AMVL constant rate,perseveration,-0.2966478147,-3,6,False,True
+947,1,outer,AMVL no stickiness,learning_rate,0.03041386145,0.005,0.995,False,True
+947,1,outer,AMVL no stickiness,inverse_temperature,12.95775442,0,20,False,True
+947,1,outer,AMVL no stickiness,loss_weight,0.3946492653,0,5,False,True
+947,1,outer,AMVL no stickiness,base_decay,0.1389513896,0,0.75,False,True
+947,1,outer,AMVL no stickiness,adaptive_decay,1,0,1,True,True
+947,1,outer,AMVL no stickiness,adaptive_rate,0.02971625801,0,1,False,True
+947,2,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+947,2,outer,Q-learning,inverse_temperature,0.1609275767,0,20,False,True
+947,2,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+947,2,outer,Sticky Q,inverse_temperature,0.1419686259,0,20,False,True
+947,2,outer,Sticky Q,perseveration,0.3719190845,-3,6,False,True
+947,2,outer,EVL,learning_rate,0.04548162834,0.005,0.995,False,True
+947,2,outer,EVL,consistency,0.9467793871,-5,5,False,True
+947,2,outer,EVL,gain_attention,0.6829253055,0,1,False,True
+947,2,outer,PVL-Delta,learning_rate,0.9345595214,0.005,0.995,False,True
+947,2,outer,PVL-Delta,inverse_temperature,0.9718311536,0,20,False,True
+947,2,outer,PVL-Delta,loss_weight,0.3393024113,0,5,False,True
+947,2,outer,PVL-Delta,curvature,0.3007584689,0.05,1,False,True
+947,2,outer,PVL-Decay,retention,0.7117748322,0,0.995,False,True
+947,2,outer,PVL-Decay,inverse_temperature,0.6403635664,0,20,False,True
+947,2,outer,PVL-Decay,loss_weight,1.319790515,0,5,False,True
+947,2,outer,PVL-Decay,curvature,0.2337319728,0.05,1,False,True
+947,2,outer,AMVL,learning_rate,0.2153615222,0.005,0.995,False,True
+947,2,outer,AMVL,inverse_temperature,4.258909075,0,20,False,True
+947,2,outer,AMVL,loss_weight,0.2176408031,0,5,False,True
+947,2,outer,AMVL,base_decay,0.5913375763,0,0.75,False,True
+947,2,outer,AMVL,adaptive_decay,0,0,1,True,True
+947,2,outer,AMVL,adaptive_rate,0,0,1,True,True
+947,2,outer,AMVL,perseveration,-0.3426421313,-3,6,False,True
+947,2,outer,AMVL constant decay,learning_rate,0.2153614326,0.005,0.995,False,True
+947,2,outer,AMVL constant decay,inverse_temperature,4.258897418,0,20,False,True
+947,2,outer,AMVL constant decay,loss_weight,0.2176415725,0,5,False,True
+947,2,outer,AMVL constant decay,base_decay,0.5913355183,0,0.75,False,True
+947,2,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+947,2,outer,AMVL constant decay,perseveration,-0.3426406124,-3,6,False,True
+947,2,outer,AMVL symmetric,learning_rate,0.005,0.005,0.995,True,True
+947,2,outer,AMVL symmetric,inverse_temperature,2.107421409,0,20,False,True
+947,2,outer,AMVL symmetric,base_decay,0.04084920515,0,0.75,False,True
+947,2,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+947,2,outer,AMVL symmetric,adaptive_rate,0.5317033027,0,1,False,True
+947,2,outer,AMVL symmetric,perseveration,0.182051014,-3,6,False,True
+947,2,outer,AMVL constant rate,learning_rate,0.2153614277,0.005,0.995,False,True
+947,2,outer,AMVL constant rate,inverse_temperature,4.258900912,0,20,False,True
+947,2,outer,AMVL constant rate,loss_weight,0.2176405198,0,5,False,True
+947,2,outer,AMVL constant rate,base_decay,0.5913369082,0,0.75,False,True
+947,2,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+947,2,outer,AMVL constant rate,perseveration,-0.3426402013,-3,6,False,True
+947,2,outer,AMVL no stickiness,learning_rate,0.2020957838,0.005,0.995,False,True
+947,2,outer,AMVL no stickiness,inverse_temperature,3.32906595,0,20,False,True
+947,2,outer,AMVL no stickiness,loss_weight,0.2767762492,0,5,False,True
+947,2,outer,AMVL no stickiness,base_decay,0.399124085,0,0.75,False,True
+947,2,outer,AMVL no stickiness,adaptive_decay,0,0,1,True,True
+947,2,outer,AMVL no stickiness,adaptive_rate,0,0,1,True,True
+947,3,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+947,3,outer,Q-learning,inverse_temperature,0.1691779795,0,20,False,True
+947,3,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+947,3,outer,Sticky Q,inverse_temperature,0.139500919,0,20,False,True
+947,3,outer,Sticky Q,perseveration,0.5591605906,-3,6,False,True
+947,3,outer,EVL,learning_rate,0.04842648929,0.005,0.995,False,True
+947,3,outer,EVL,consistency,0.9464811739,-5,5,False,True
+947,3,outer,EVL,gain_attention,0.6761122162,0,1,False,True
+947,3,outer,PVL-Delta,learning_rate,0.9545106342,0.005,0.995,False,True
+947,3,outer,PVL-Delta,inverse_temperature,0.8449657697,0,20,False,True
+947,3,outer,PVL-Delta,loss_weight,0.6282913503,0,5,False,True
+947,3,outer,PVL-Delta,curvature,0.1283720256,0.05,1,False,True
+947,3,outer,PVL-Decay,retention,0.6606540625,0,0.995,False,True
+947,3,outer,PVL-Decay,inverse_temperature,0.7514525742,0,20,False,True
+947,3,outer,PVL-Decay,loss_weight,1.318174251,0,5,False,True
+947,3,outer,PVL-Decay,curvature,0.1412380828,0.05,1,False,True
+947,3,outer,AMVL,learning_rate,0.1159365732,0.005,0.995,False,True
+947,3,outer,AMVL,inverse_temperature,6.7099338,0,20,False,True
+947,3,outer,AMVL,loss_weight,0.2773744561,0,5,False,True
+947,3,outer,AMVL,base_decay,0.6926297126,0,0.75,False,True
+947,3,outer,AMVL,adaptive_decay,0,0,1,True,True
+947,3,outer,AMVL,adaptive_rate,0,0,1,True,True
+947,3,outer,AMVL,perseveration,-0.0993863455,-3,6,False,True
+947,3,outer,AMVL constant decay,learning_rate,0.1159326421,0.005,0.995,False,True
+947,3,outer,AMVL constant decay,inverse_temperature,6.710181121,0,20,False,True
+947,3,outer,AMVL constant decay,loss_weight,0.2773759928,0,5,False,True
+947,3,outer,AMVL constant decay,base_decay,0.6926370989,0,0.75,False,True
+947,3,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+947,3,outer,AMVL constant decay,perseveration,-0.0993949975,-3,6,False,True
+947,3,outer,AMVL symmetric,learning_rate,0.01118809277,0.005,0.995,False,True
+947,3,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+947,3,outer,AMVL symmetric,base_decay,0.1203845378,0,0.75,False,True
+947,3,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+947,3,outer,AMVL symmetric,adaptive_rate,0.01276006209,0,1,False,True
+947,3,outer,AMVL symmetric,perseveration,0.3813219965,-3,6,False,True
+947,3,outer,AMVL constant rate,learning_rate,0.115933814,0.005,0.995,False,True
+947,3,outer,AMVL constant rate,inverse_temperature,6.710071872,0,20,False,True
+947,3,outer,AMVL constant rate,loss_weight,0.2773758862,0,5,False,True
+947,3,outer,AMVL constant rate,base_decay,0.6926332391,0,0.75,False,True
+947,3,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+947,3,outer,AMVL constant rate,perseveration,-0.09938575236,-3,6,False,True
+947,3,outer,AMVL no stickiness,learning_rate,0.08493646742,0.005,0.995,False,True
+947,3,outer,AMVL no stickiness,inverse_temperature,7.554204306,0,20,False,True
+947,3,outer,AMVL no stickiness,loss_weight,0.3136747796,0,5,False,True
+947,3,outer,AMVL no stickiness,base_decay,0.6590640916,0,0.75,False,True
+947,3,outer,AMVL no stickiness,adaptive_decay,0,0,1,True,True
+947,3,outer,AMVL no stickiness,adaptive_rate,0.02114117076,0,1,False,True
+947,4,outer,Q-learning,learning_rate,0.9872205058,0.005,0.995,False,True
+947,4,outer,Q-learning,inverse_temperature,0.1529841862,0,20,False,True
+947,4,outer,Sticky Q,learning_rate,0.9843708909,0.005,0.995,False,True
+947,4,outer,Sticky Q,inverse_temperature,0.1383343044,0,20,False,True
+947,4,outer,Sticky Q,perseveration,0.3161730202,-3,6,False,True
+947,4,outer,EVL,learning_rate,0.05778949594,0.005,0.995,False,True
+947,4,outer,EVL,consistency,0.8565679591,-5,5,False,True
+947,4,outer,EVL,gain_attention,0.6890655771,0,1,False,True
+947,4,outer,PVL-Delta,learning_rate,0.8954628283,0.005,0.995,False,True
+947,4,outer,PVL-Delta,inverse_temperature,0.9425936062,0,20,False,True
+947,4,outer,PVL-Delta,loss_weight,0.3751140885,0,5,False,True
+947,4,outer,PVL-Delta,curvature,0.2572336934,0.05,1,False,True
+947,4,outer,PVL-Decay,retention,0.7322817477,0,0.995,False,True
+947,4,outer,PVL-Decay,inverse_temperature,0.6032294291,0,20,False,True
+947,4,outer,PVL-Decay,loss_weight,1.325450094,0,5,False,True
+947,4,outer,PVL-Decay,curvature,0.2684659089,0.05,1,False,True
+947,4,outer,AMVL,learning_rate,0.1180178186,0.005,0.995,False,True
+947,4,outer,AMVL,inverse_temperature,7.237352462,0,20,False,True
+947,4,outer,AMVL,loss_weight,0.28674362,0,5,False,True
+947,4,outer,AMVL,base_decay,0.664511773,0,0.75,False,True
+947,4,outer,AMVL,adaptive_decay,0,0,1,True,True
+947,4,outer,AMVL,adaptive_rate,0,0,1,True,True
+947,4,outer,AMVL,perseveration,-0.4211757422,-3,6,False,True
+947,4,outer,AMVL constant decay,learning_rate,0.1180168115,0.005,0.995,False,True
+947,4,outer,AMVL constant decay,inverse_temperature,7.237380108,0,20,False,True
+947,4,outer,AMVL constant decay,loss_weight,0.2867470872,0,5,False,True
+947,4,outer,AMVL constant decay,base_decay,0.6645073516,0,0.75,False,True
+947,4,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+947,4,outer,AMVL constant decay,perseveration,-0.4211741724,-3,6,False,True
+947,4,outer,AMVL symmetric,learning_rate,0.0103646364,0.005,0.995,False,True
+947,4,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+947,4,outer,AMVL symmetric,base_decay,0.1732367107,0,0.75,False,True
+947,4,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+947,4,outer,AMVL symmetric,adaptive_rate,0.02382527661,0,1,False,True
+947,4,outer,AMVL symmetric,perseveration,0.05720635785,-3,6,False,True
+947,4,outer,AMVL constant rate,learning_rate,0.1180175113,0.005,0.995,False,True
+947,4,outer,AMVL constant rate,inverse_temperature,7.237348128,0,20,False,True
+947,4,outer,AMVL constant rate,loss_weight,0.2867451574,0,5,False,True
+947,4,outer,AMVL constant rate,base_decay,0.6645088795,0,0.75,False,True
+947,4,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+947,4,outer,AMVL constant rate,perseveration,-0.4211759896,-3,6,False,True
+947,4,outer,AMVL no stickiness,learning_rate,0.01627460081,0.005,0.995,False,True
+947,4,outer,AMVL no stickiness,inverse_temperature,12.46186851,0,20,False,True
+947,4,outer,AMVL no stickiness,loss_weight,0.4378886775,0,5,False,True
+947,4,outer,AMVL no stickiness,base_decay,0.1188526915,0,0.75,False,True
+947,4,outer,AMVL no stickiness,adaptive_decay,1,0,1,True,True
+947,4,outer,AMVL no stickiness,adaptive_rate,0.07090087531,0,1,False,True
+947,5,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+947,5,outer,Q-learning,inverse_temperature,0.1652396511,0,20,False,True
+947,5,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+947,5,outer,Sticky Q,inverse_temperature,0.1377940358,0,20,False,True
+947,5,outer,Sticky Q,perseveration,0.5365779524,-3,6,False,True
+947,5,outer,EVL,learning_rate,0.04980058367,0.005,0.995,False,True
+947,5,outer,EVL,consistency,0.9309585613,-5,5,False,True
+947,5,outer,EVL,gain_attention,0.6808787083,0,1,False,True
+947,5,outer,PVL-Delta,learning_rate,0.9748204184,0.005,0.995,False,True
+947,5,outer,PVL-Delta,inverse_temperature,0.9036090927,0,20,False,True
+947,5,outer,PVL-Delta,loss_weight,0.4564810792,0,5,False,True
+947,5,outer,PVL-Delta,curvature,0.1930245992,0.05,1,False,True
+947,5,outer,PVL-Decay,retention,0.6683788956,0,0.995,False,True
+947,5,outer,PVL-Decay,inverse_temperature,0.749954113,0,20,False,True
+947,5,outer,PVL-Decay,loss_weight,1.188908138,0,5,False,True
+947,5,outer,PVL-Decay,curvature,0.2159574212,0.05,1,False,True
+947,5,outer,AMVL,learning_rate,0.1419297356,0.005,0.995,False,True
+947,5,outer,AMVL,inverse_temperature,5.688575359,0,20,False,True
+947,5,outer,AMVL,loss_weight,0.2750634589,0,5,False,True
+947,5,outer,AMVL,base_decay,0.6526373103,0,0.75,False,True
+947,5,outer,AMVL,adaptive_decay,0,0,1,True,True
+947,5,outer,AMVL,adaptive_rate,0,0,1,True,True
+947,5,outer,AMVL,perseveration,-0.1360460639,-3,6,False,True
+947,5,outer,AMVL constant decay,learning_rate,0.1419306146,0.005,0.995,False,True
+947,5,outer,AMVL constant decay,inverse_temperature,5.688554226,0,20,False,True
+947,5,outer,AMVL constant decay,loss_weight,0.2750622619,0,5,False,True
+947,5,outer,AMVL constant decay,base_decay,0.6526381309,0,0.75,False,True
+947,5,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+947,5,outer,AMVL constant decay,perseveration,-0.1360480738,-3,6,False,True
+947,5,outer,AMVL symmetric,learning_rate,0.01622308544,0.005,0.995,False,True
+947,5,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+947,5,outer,AMVL symmetric,base_decay,0.1440342877,0,0.75,False,True
+947,5,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+947,5,outer,AMVL symmetric,adaptive_rate,0.001626115571,0,1,False,True
+947,5,outer,AMVL symmetric,perseveration,0.3337078102,-3,6,False,True
+947,5,outer,AMVL constant rate,learning_rate,0.1419253268,0.005,0.995,False,True
+947,5,outer,AMVL constant rate,inverse_temperature,5.688719468,0,20,False,True
+947,5,outer,AMVL constant rate,loss_weight,0.2750664932,0,5,False,True
+947,5,outer,AMVL constant rate,base_decay,0.6526378201,0,0.75,False,True
+947,5,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+947,5,outer,AMVL constant rate,perseveration,-0.136043922,-3,6,False,True
+947,5,outer,AMVL no stickiness,learning_rate,0.1113842648,0.005,0.995,False,True
+947,5,outer,AMVL no stickiness,inverse_temperature,6.225660197,0,20,False,True
+947,5,outer,AMVL no stickiness,loss_weight,0.3182748259,0,5,False,True
+947,5,outer,AMVL no stickiness,base_decay,0.6031548155,0,0.75,False,True
+947,5,outer,AMVL no stickiness,adaptive_decay,0,0,1,True,True
+947,5,outer,AMVL no stickiness,adaptive_rate,0,0,1,True,True
+2026,1,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+2026,1,outer,Q-learning,inverse_temperature,0.1371432497,0,20,False,True
+2026,1,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+2026,1,outer,Sticky Q,inverse_temperature,0.1204456707,0,20,False,True
+2026,1,outer,Sticky Q,perseveration,0.3898459082,-3,6,False,True
+2026,1,outer,EVL,learning_rate,0.04928975086,0.005,0.995,False,True
+2026,1,outer,EVL,consistency,0.9093290393,-5,5,False,True
+2026,1,outer,EVL,gain_attention,0.6931433104,0,1,False,True
+2026,1,outer,PVL-Delta,learning_rate,0.9205742342,0.005,0.995,False,True
+2026,1,outer,PVL-Delta,inverse_temperature,0.9442335058,0,20,False,True
+2026,1,outer,PVL-Delta,loss_weight,0.2695660291,0,5,False,True
+2026,1,outer,PVL-Delta,curvature,0.3243684878,0.05,1,False,True
+2026,1,outer,PVL-Decay,retention,0.7188680403,0,0.995,False,True
+2026,1,outer,PVL-Decay,inverse_temperature,0.6207661108,0,20,False,True
+2026,1,outer,PVL-Decay,loss_weight,1.134485817,0,5,False,True
+2026,1,outer,PVL-Decay,curvature,0.2724847527,0.05,1,False,True
+2026,1,outer,AMVL,learning_rate,0.1322422508,0.005,0.995,False,True
+2026,1,outer,AMVL,inverse_temperature,6.573857512,0,20,False,True
+2026,1,outer,AMVL,loss_weight,0.2159787147,0,5,False,True
+2026,1,outer,AMVL,base_decay,0.75,0,0.75,True,True
+2026,1,outer,AMVL,adaptive_decay,0,0,1,True,True
+2026,1,outer,AMVL,adaptive_rate,0,0,1,True,True
+2026,1,outer,AMVL,perseveration,-0.3858812868,-3,6,False,True
+2026,1,outer,AMVL constant decay,learning_rate,0.1322409085,0.005,0.995,False,True
+2026,1,outer,AMVL constant decay,inverse_temperature,6.573903407,0,20,False,True
+2026,1,outer,AMVL constant decay,loss_weight,0.2159802746,0,5,False,True
+2026,1,outer,AMVL constant decay,base_decay,0.75,0,0.75,True,True
+2026,1,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+2026,1,outer,AMVL constant decay,perseveration,-0.3858792515,-3,6,False,True
+2026,1,outer,AMVL symmetric,learning_rate,0.01252100993,0.005,0.995,False,True
+2026,1,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+2026,1,outer,AMVL symmetric,base_decay,0.1907692968,0,0.75,False,True
+2026,1,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+2026,1,outer,AMVL symmetric,adaptive_rate,0.008444844544,0,1,False,True
+2026,1,outer,AMVL symmetric,perseveration,0.1989428025,-3,6,False,True
+2026,1,outer,AMVL constant rate,learning_rate,0.1322430169,0.005,0.995,False,True
+2026,1,outer,AMVL constant rate,inverse_temperature,6.573822801,0,20,False,True
+2026,1,outer,AMVL constant rate,loss_weight,0.215978627,0,5,False,True
+2026,1,outer,AMVL constant rate,base_decay,0.75,0,0.75,True,True
+2026,1,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+2026,1,outer,AMVL constant rate,perseveration,-0.3858815096,-3,6,False,True
+2026,1,outer,AMVL no stickiness,learning_rate,0.03010567519,0.005,0.995,False,True
+2026,1,outer,AMVL no stickiness,inverse_temperature,12.95755137,0,20,False,True
+2026,1,outer,AMVL no stickiness,loss_weight,0.3520165987,0,5,False,True
+2026,1,outer,AMVL no stickiness,base_decay,0.2814864401,0,0.75,False,True
+2026,1,outer,AMVL no stickiness,adaptive_decay,1,0,1,True,True
+2026,1,outer,AMVL no stickiness,adaptive_rate,0.03315069302,0,1,False,True
+2026,2,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+2026,2,outer,Q-learning,inverse_temperature,0.1767241422,0,20,False,True
+2026,2,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+2026,2,outer,Sticky Q,inverse_temperature,0.1541501486,0,20,False,True
+2026,2,outer,Sticky Q,perseveration,0.4081555628,-3,6,False,True
+2026,2,outer,EVL,learning_rate,0.05351224253,0.005,0.995,False,True
+2026,2,outer,EVL,consistency,0.8860303551,-5,5,False,True
+2026,2,outer,EVL,gain_attention,0.6775314477,0,1,False,True
+2026,2,outer,PVL-Delta,learning_rate,0.9687202957,0.005,0.995,False,True
+2026,2,outer,PVL-Delta,inverse_temperature,0.8847739068,0,20,False,True
+2026,2,outer,PVL-Delta,loss_weight,0.5492754388,0,5,False,True
+2026,2,outer,PVL-Delta,curvature,0.1497120236,0.05,1,False,True
+2026,2,outer,PVL-Decay,retention,0.6698930915,0,0.995,False,True
+2026,2,outer,PVL-Decay,inverse_temperature,0.6963620934,0,20,False,True
+2026,2,outer,PVL-Decay,loss_weight,1.645619294,0,5,False,True
+2026,2,outer,PVL-Decay,curvature,0.2063351511,0.05,1,False,True
+2026,2,outer,AMVL,learning_rate,0.1692034988,0.005,0.995,False,True
+2026,2,outer,AMVL,inverse_temperature,5.322203646,0,20,False,True
+2026,2,outer,AMVL,loss_weight,0.3406825772,0,5,False,True
+2026,2,outer,AMVL,base_decay,0.6797913099,0,0.75,False,True
+2026,2,outer,AMVL,adaptive_decay,0,0,1,True,True
+2026,2,outer,AMVL,adaptive_rate,0,0,1,True,True
+2026,2,outer,AMVL,perseveration,-0.2811596294,-3,6,False,True
+2026,2,outer,AMVL constant decay,learning_rate,0.1692008611,0.005,0.995,False,True
+2026,2,outer,AMVL constant decay,inverse_temperature,5.322289269,0,20,False,True
+2026,2,outer,AMVL constant decay,loss_weight,0.3406836847,0,5,False,True
+2026,2,outer,AMVL constant decay,base_decay,0.6797986853,0,0.75,False,True
+2026,2,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+2026,2,outer,AMVL constant decay,perseveration,-0.2811609113,-3,6,False,True
+2026,2,outer,AMVL symmetric,learning_rate,0.005,0.005,0.995,True,True
+2026,2,outer,AMVL symmetric,inverse_temperature,5.278137405,0,20,False,True
+2026,2,outer,AMVL symmetric,base_decay,0.3067210023,0,0.75,False,True
+2026,2,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+2026,2,outer,AMVL symmetric,adaptive_rate,0.255384236,0,1,False,True
+2026,2,outer,AMVL symmetric,perseveration,0.08507868455,-3,6,False,True
+2026,2,outer,AMVL constant rate,learning_rate,0.1692049669,0.005,0.995,False,True
+2026,2,outer,AMVL constant rate,inverse_temperature,5.322200988,0,20,False,True
+2026,2,outer,AMVL constant rate,loss_weight,0.3406795614,0,5,False,True
+2026,2,outer,AMVL constant rate,base_decay,0.6797996419,0,0.75,False,True
+2026,2,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+2026,2,outer,AMVL constant rate,perseveration,-0.2811643199,-3,6,False,True
+2026,2,outer,AMVL no stickiness,learning_rate,0.04750768973,0.005,0.995,False,True
+2026,2,outer,AMVL no stickiness,inverse_temperature,7.506201936,0,20,False,True
+2026,2,outer,AMVL no stickiness,loss_weight,0.4922332758,0,5,False,True
+2026,2,outer,AMVL no stickiness,base_decay,0.315922623,0,0.75,False,True
+2026,2,outer,AMVL no stickiness,adaptive_decay,1,0,1,True,True
+2026,2,outer,AMVL no stickiness,adaptive_rate,0.1077241522,0,1,False,True
+2026,3,outer,Q-learning,learning_rate,0.9910762523,0.005,0.995,False,True
+2026,3,outer,Q-learning,inverse_temperature,0.1626313896,0,20,False,True
+2026,3,outer,Sticky Q,learning_rate,0.9875740012,0.005,0.995,False,True
+2026,3,outer,Sticky Q,inverse_temperature,0.1435182905,0,20,False,True
+2026,3,outer,Sticky Q,perseveration,0.3871567321,-3,6,False,True
+2026,3,outer,EVL,learning_rate,0.04139102758,0.005,0.995,False,True
+2026,3,outer,EVL,consistency,1.012047399,-5,5,False,True
+2026,3,outer,EVL,gain_attention,0.6689313257,0,1,False,True
+2026,3,outer,PVL-Delta,learning_rate,0.9270916524,0.005,0.995,False,True
+2026,3,outer,PVL-Delta,inverse_temperature,0.8423591792,0,20,False,True
+2026,3,outer,PVL-Delta,loss_weight,0.561652272,0,5,False,True
+2026,3,outer,PVL-Delta,curvature,0.1677703643,0.05,1,False,True
+2026,3,outer,PVL-Decay,retention,0.7275913106,0,0.995,False,True
+2026,3,outer,PVL-Decay,inverse_temperature,0.6110094341,0,20,False,True
+2026,3,outer,PVL-Decay,loss_weight,1.518913516,0,5,False,True
+2026,3,outer,PVL-Decay,curvature,0.158089434,0.05,1,False,True
+2026,3,outer,AMVL,learning_rate,0.03806539772,0.005,0.995,False,True
+2026,3,outer,AMVL,inverse_temperature,16.06770488,0,20,False,True
+2026,3,outer,AMVL,loss_weight,0.3731930465,0,5,False,True
+2026,3,outer,AMVL,base_decay,0.212516433,0,0.75,False,True
+2026,3,outer,AMVL,adaptive_decay,1,0,1,True,True
+2026,3,outer,AMVL,adaptive_rate,0,0,1,True,True
+2026,3,outer,AMVL,perseveration,-0.155344197,-3,6,False,True
+2026,3,outer,AMVL constant decay,learning_rate,0.05784354811,0.005,0.995,False,True
+2026,3,outer,AMVL constant decay,inverse_temperature,11.61891283,0,20,False,True
+2026,3,outer,AMVL constant decay,loss_weight,0.3453277427,0,5,False,True
+2026,3,outer,AMVL constant decay,base_decay,0.5717196947,0,0.75,False,True
+2026,3,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+2026,3,outer,AMVL constant decay,perseveration,-0.1973469916,-3,6,False,True
+2026,3,outer,AMVL symmetric,learning_rate,0.01703818306,0.005,0.995,False,True
+2026,3,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+2026,3,outer,AMVL symmetric,base_decay,0,0,0.75,True,True
+2026,3,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+2026,3,outer,AMVL symmetric,adaptive_rate,0,0,1,True,True
+2026,3,outer,AMVL symmetric,perseveration,0.1877300723,-3,6,False,True
+2026,3,outer,AMVL constant rate,learning_rate,0.0380621928,0.005,0.995,False,True
+2026,3,outer,AMVL constant rate,inverse_temperature,16.06894469,0,20,False,True
+2026,3,outer,AMVL constant rate,loss_weight,0.3731960032,0,5,False,True
+2026,3,outer,AMVL constant rate,base_decay,0.2125247061,0,0.75,False,True
+2026,3,outer,AMVL constant rate,adaptive_decay,1,0,1,True,True
+2026,3,outer,AMVL constant rate,perseveration,-0.1553463038,-3,6,False,True
+2026,3,outer,AMVL no stickiness,learning_rate,0.02412664608,0.005,0.995,False,True
+2026,3,outer,AMVL no stickiness,inverse_temperature,19.63624888,0,20,False,True
+2026,3,outer,AMVL no stickiness,loss_weight,0.4183565214,0,5,False,True
+2026,3,outer,AMVL no stickiness,base_decay,0.0668755489,0,0.75,False,True
+2026,3,outer,AMVL no stickiness,adaptive_decay,1,0,1,True,True
+2026,3,outer,AMVL no stickiness,adaptive_rate,0.005671379397,0,1,False,True
+2026,4,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+2026,4,outer,Q-learning,inverse_temperature,0.1710757258,0,20,False,True
+2026,4,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+2026,4,outer,Sticky Q,inverse_temperature,0.141603554,0,20,False,True
+2026,4,outer,Sticky Q,perseveration,0.5398831561,-3,6,False,True
+2026,4,outer,EVL,learning_rate,0.05463223872,0.005,0.995,False,True
+2026,4,outer,EVL,consistency,0.915483613,-5,5,False,True
+2026,4,outer,EVL,gain_attention,0.6885290246,0,1,False,True
+2026,4,outer,PVL-Delta,learning_rate,0.9543319488,0.005,0.995,False,True
+2026,4,outer,PVL-Delta,inverse_temperature,0.9652972437,0,20,False,True
+2026,4,outer,PVL-Delta,loss_weight,0.4196846367,0,5,False,True
+2026,4,outer,PVL-Delta,curvature,0.2294441241,0.05,1,False,True
+2026,4,outer,PVL-Decay,retention,0.6896189406,0,0.995,False,True
+2026,4,outer,PVL-Decay,inverse_temperature,0.7360140016,0,20,False,True
+2026,4,outer,PVL-Decay,loss_weight,1.16072142,0,5,False,True
+2026,4,outer,PVL-Decay,curvature,0.2116005645,0.05,1,False,True
+2026,4,outer,AMVL,learning_rate,0.1519836516,0.005,0.995,False,True
+2026,4,outer,AMVL,inverse_temperature,5.416862168,0,20,False,True
+2026,4,outer,AMVL,loss_weight,0.2507276711,0,5,False,True
+2026,4,outer,AMVL,base_decay,0.6340426119,0,0.75,False,True
+2026,4,outer,AMVL,adaptive_decay,0,0,1,True,True
+2026,4,outer,AMVL,adaptive_rate,0,0,1,True,True
+2026,4,outer,AMVL,perseveration,-0.1502899246,-3,6,False,True
+2026,4,outer,AMVL constant decay,learning_rate,0.1519831815,0.005,0.995,False,True
+2026,4,outer,AMVL constant decay,inverse_temperature,5.416865778,0,20,False,True
+2026,4,outer,AMVL constant decay,loss_weight,0.2507283926,0,5,False,True
+2026,4,outer,AMVL constant decay,base_decay,0.6340398893,0,0.75,False,True
+2026,4,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+2026,4,outer,AMVL constant decay,perseveration,-0.1502888229,-3,6,False,True
+2026,4,outer,AMVL symmetric,learning_rate,0.00997440001,0.005,0.995,False,True
+2026,4,outer,AMVL symmetric,inverse_temperature,20,0,20,True,True
+2026,4,outer,AMVL symmetric,base_decay,0.09685272776,0,0.75,False,True
+2026,4,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+2026,4,outer,AMVL symmetric,adaptive_rate,0.01566915921,0,1,False,True
+2026,4,outer,AMVL symmetric,perseveration,0.3528853201,-3,6,False,True
+2026,4,outer,AMVL constant rate,learning_rate,0.1519826653,0.005,0.995,False,True
+2026,4,outer,AMVL constant rate,inverse_temperature,5.41684387,0,20,False,True
+2026,4,outer,AMVL constant rate,loss_weight,0.2507295498,0,5,False,True
+2026,4,outer,AMVL constant rate,base_decay,0.6340362394,0,0.75,False,True
+2026,4,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+2026,4,outer,AMVL constant rate,perseveration,-0.1502852527,-3,6,False,True
+2026,4,outer,AMVL no stickiness,learning_rate,0.124459137,0.005,0.995,False,True
+2026,4,outer,AMVL no stickiness,inverse_temperature,5.649938586,0,20,False,True
+2026,4,outer,AMVL no stickiness,loss_weight,0.2921249703,0,5,False,True
+2026,4,outer,AMVL no stickiness,base_decay,0.5752502937,0,0.75,False,True
+2026,4,outer,AMVL no stickiness,adaptive_decay,0,0,1,True,True
+2026,4,outer,AMVL no stickiness,adaptive_rate,0,0,1,True,True
+2026,5,outer,Q-learning,learning_rate,0.995,0.005,0.995,True,True
+2026,5,outer,Q-learning,inverse_temperature,0.1570110529,0,20,False,True
+2026,5,outer,Sticky Q,learning_rate,0.995,0.005,0.995,True,True
+2026,5,outer,Sticky Q,inverse_temperature,0.1357225343,0,20,False,True
+2026,5,outer,Sticky Q,perseveration,0.4410546026,-3,6,False,True
+2026,5,outer,EVL,learning_rate,0.04878471914,0.005,0.995,False,True
+2026,5,outer,EVL,consistency,0.9205521987,-5,5,False,True
+2026,5,outer,EVL,gain_attention,0.6806062362,0,1,False,True
+2026,5,outer,PVL-Delta,learning_rate,0.9391857416,0.005,0.995,False,True
+2026,5,outer,PVL-Delta,inverse_temperature,0.8796546834,0,20,False,True
+2026,5,outer,PVL-Delta,loss_weight,0.4552296046,0,5,False,True
+2026,5,outer,PVL-Delta,curvature,0.2307267067,0.05,1,False,True
+2026,5,outer,PVL-Decay,retention,0.7030852236,0,0.995,False,True
+2026,5,outer,PVL-Decay,inverse_temperature,0.6717285355,0,20,False,True
+2026,5,outer,PVL-Decay,loss_weight,1.186920871,0,5,False,True
+2026,5,outer,PVL-Decay,curvature,0.2338848613,0.05,1,False,True
+2026,5,outer,AMVL,learning_rate,0.1875404214,0.005,0.995,False,True
+2026,5,outer,AMVL,inverse_temperature,4.680861843,0,20,False,True
+2026,5,outer,AMVL,loss_weight,0.22324258,0,5,False,True
+2026,5,outer,AMVL,base_decay,0.6300423781,0,0.75,False,True
+2026,5,outer,AMVL,adaptive_decay,0,0,1,True,True
+2026,5,outer,AMVL,adaptive_rate,0,0,1,True,True
+2026,5,outer,AMVL,perseveration,-0.2594902566,-3,6,False,True
+2026,5,outer,AMVL constant decay,learning_rate,0.1875392011,0.005,0.995,False,True
+2026,5,outer,AMVL constant decay,inverse_temperature,4.680870067,0,20,False,True
+2026,5,outer,AMVL constant decay,loss_weight,0.2232437934,0,5,False,True
+2026,5,outer,AMVL constant decay,base_decay,0.6300413219,0,0.75,False,True
+2026,5,outer,AMVL constant decay,adaptive_rate,0,0,1,True,True
+2026,5,outer,AMVL constant decay,perseveration,-0.2594874101,-3,6,False,True
+2026,5,outer,AMVL symmetric,learning_rate,0.005,0.005,0.995,True,True
+2026,5,outer,AMVL symmetric,inverse_temperature,1.729831323,0,20,False,True
+2026,5,outer,AMVL symmetric,base_decay,0,0,0.75,True,True
+2026,5,outer,AMVL symmetric,adaptive_decay,1,0,1,True,True
+2026,5,outer,AMVL symmetric,adaptive_rate,0.6319803806,0,1,False,True
+2026,5,outer,AMVL symmetric,perseveration,0.2779949514,-3,6,False,True
+2026,5,outer,AMVL constant rate,learning_rate,0.1875390138,0.005,0.995,False,True
+2026,5,outer,AMVL constant rate,inverse_temperature,4.680851485,0,20,False,True
+2026,5,outer,AMVL constant rate,loss_weight,0.2232450079,0,5,False,True
+2026,5,outer,AMVL constant rate,base_decay,0.6300335996,0,0.75,False,True
+2026,5,outer,AMVL constant rate,adaptive_decay,0,0,1,True,True
+2026,5,outer,AMVL constant rate,perseveration,-0.2594826573,-3,6,False,True
+2026,5,outer,AMVL no stickiness,learning_rate,0.161492236,0.005,0.995,False,True
+2026,5,outer,AMVL no stickiness,inverse_temperature,4.222973127,0,20,False,True
+2026,5,outer,AMVL no stickiness,loss_weight,0.2819441663,0,5,False,True
+2026,5,outer,AMVL no stickiness,base_decay,0.4913570384,0,0.75,False,True
+2026,5,outer,AMVL no stickiness,adaptive_decay,0,0,1,True,True
+2026,5,outer,AMVL no stickiness,adaptive_rate,0,0,1,True,True

@@ -18,4 +18,4 @@ NEUROMARKET_RUN=results/reproduction python -m pytest -q
 NEUROMARKET_RUN=results/reproduction python -m streamlit run dashboard/app.py
 ```
 
-The [run manifest](results/primary/run.json) preserves original file hashes. The archive retains aggregate empirical tables, fold-level diagnostics and synthetic recovery. Participant-level predictions, split membership, prefix estimates and behavior tables stay local. The dashboard displays participant views when those tables exist in a local complete run. Numerical results can vary with libraries and CPU architecture. The dataset license covers the source data; the project code license is pending.
+The [run manifest](results/primary/run.json) preserves original file hashes. The archive retains aggregate empirical tables, fold-level diagnostics and synthetic recovery. Participant-level predictions, split membership, prefix estimates and behavior tables stay local. The dashboard displays participant views when those tables exist in a local complete run. Numerical results can vary with libraries and CPU architecture. The dataset license covers the source data; the project code is available under the [MIT License](LICENSE).

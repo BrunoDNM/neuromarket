@@ -23,3 +23,5 @@ python -m streamlit run dashboard/app.py --server.address 127.0.0.1
 ```
 
 See the [technical guide](TECHNICAL.md), [results and limitations](reports/results.md), and [dataset attribution](reports/dataset.md).
+
+The project code is available under the [MIT License](LICENSE).
